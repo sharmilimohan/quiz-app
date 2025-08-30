@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/quiz-app/static/css/main.a6742133.css",
+    "main.js": "/quiz-app/static/js/main.9f57778a.js",
+    "static/js/453.ffc69977.chunk.js": "/quiz-app/static/js/453.ffc69977.chunk.js",
+    "index.html": "/quiz-app/index.html",
+    "main.a6742133.css.map": "/quiz-app/static/css/main.a6742133.css.map",
+    "main.9f57778a.js.map": "/quiz-app/static/js/main.9f57778a.js.map",
+    "453.ffc69977.chunk.js.map": "/quiz-app/static/js/453.ffc69977.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a6742133.css",
+    "static/js/main.9f57778a.js"
+  ]
+}
